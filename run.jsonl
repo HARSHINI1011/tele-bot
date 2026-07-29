@@ -1,0 +1,2 @@
+{"type": "incoming", "chat_id": 7360052250, "text": "what is 20% of 200?", "timestamp": 1785336776.2840996}
+{"type": "outgoing", "chat_id": 7360052250, "text": "{\"answer\": 40, \"log_url\": \"https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/run.jsonl\"}", "timestamp": 1785336783.741849}
